@@ -31,6 +31,45 @@ The project explores the design of a modern community and communication platform
 
 ## 🔗 View Figma Design
 
+---
+
+## 🎨 Obsidian – UI/UX Design Screenshots
+
+These Figma screens showcase the proposed desktop communication platform.
+
+### 1. Login
+![Login](obsidian-login.png)
+
+### 2. Home / Friends
+![Home Friends](obsidian-home-friends.png)
+
+### 3. Add Friend
+![Add Friend](obsidian-add-friend.png)
+
+### 4. Discover Communities
+![Discover Communities](obsidian-discover-communities.png)
+
+### 5. Community Chat
+![Community Chat](obsidian-community-chat.png)
+
+### 6. Direct Message
+![Direct Message](obsidian-direct-message.png)
+
+### 7. Voice Channel
+![Voice Channel](obsidian-voice-channel.png)
+
+### 8. Profile Settings
+![Profile Settings](obsidian-profile-settings.png)
+
+### 9. Notifications
+![Notifications](obsidian-notifications.png)
+
+### 10. Create Community
+![Create Community](obsidian-create-community.png)
+
+### 11. Community Settings
+![Community Settings](obsidian-community-settings.png)
+
 **[Open Obsidian – Figma Design](https://www.figma.com/design/eUGe2hNU1K2OZcrRCicd7r/Untitled?node-id=0-1)**
 
 ## 📌 Project Information
